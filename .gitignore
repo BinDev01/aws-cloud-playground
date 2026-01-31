@@ -1,0 +1,79 @@
+# =============================================================================
+# Terraform
+# =============================================================================
+
+# Local .terraform directories (provider plugins, modules cache)
+.terraform/
+**/.terraform/*
+
+# Terraform state files (sensitive; use remote backend in production)
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+
+# Terraform plan output (can contain sensitive data)
+*.tfplan
+*.tfplan.*
+plan.out
+out.tfplan
+
+# Crash log files
+crash.log
+crash.*.log
+crash.log.*
+
+# Override files (local overrides, not for sharing)
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraform.lock.hcl.local
+
+# =============================================================================
+# Terraform variables and backend config (often contain secrets)
+# =============================================================================
+
+# Variable values (uncomment to ignore example too: terraform.tfvars.example)
+*.tfvars
+*.tfvars.json
+backend-config.tfvars
+backend-config.*.tfvars
+*.auto.tfvars
+*.auto.tfvars.json
+
+# =============================================================================
+# Terraform CLI and credentials
+# =============================================================================
+
+# CLI config (may contain credentials)
+.terraformrc
+terraform.rc
+.terraformrc.json
+
+# =============================================================================
+# General
+# =============================================================================
+
+# Backup and temp files
+*.backup
+*.bak
+*.tmp
+*.temp
+*~
+
+# Environment and secrets
+.env
+.env.*
+.env.local
+!.env.example
+
+# IDE and editors
+.idea/
+.vscode/
+*.swp
+*.swo
+*.sublime-*
+
+# OS
+.DS_Store
+Thumbs.db
